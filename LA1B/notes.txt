@@ -1,22 +1,22 @@
 LA1B NOTES — My development environment
-Name / class:
+Name / class: [Mdm. Shu] / DIT2C/DIT2D
 
 1. Software and its purpose
-VS Code                 :
-Live Server (extension) :
-Browser + DevTools      :
-XAMPP (Apache)          :
-Bootstrap CSS + JS      :
-Bootstrap Icons         :
+VS Code                 : Editor kod untuk menulis dan mengurus fail projek (HTML, CSS, PHP, dll.).
+Live Server (extension) : Menjalankan halaman web secara lokal dan auto-reload bila fail disimpan (sesuai untuk fail statik).
+Browser + DevTools      : Memaparkan halaman web serta memeriksa elemen, Network, dan menyekat/menguji fail (F12).
+XAMPP (Apache)          : Pelayan web lokal yang boleh memproses fail statik dan juga skrip pelayan seperti PHP.
+Bootstrap CSS + JS      : Rangka kerja UI untuk gaya reka bentuk responsif (butang, jadual, kad) dan interaksi JS (seperti collapse).
+Bootstrap Icons         : Set ikon vektor yang boleh ditambah pada halaman web menggunakan kelas ikon.
 
 2. Live Server vs Apache (XAMPP)
 Live Server address     : http://127.0.0.1:5500/index.html
 Apache address          : http://localhost/dfk20013/LA1B/
-masa.php on Apache      :
-masa.php on Live Server :
+masa.php on Apache      : Berfungsi dengan baik — memaparkan tarikh, masa semasa dari pelayan, dan versi PHP yang dijana semula setiap kali ditekan F5.
+masa.php on Live Server : Tidak dapat menjalankan PHP — memaparkan kod mentah atau memuat turun fail kerana Live Server hanya untuk fail statik.
 
 3. CDN vs local copy
-CDN bootstrap.min.css blocked, my page looked :
-Local css/bootstrap.min.css, my page looked   :
-One good point of a CDN                       :
-One good point of a local copy                :
+CDN bootstrap.min.css blocked, my page looked : Kembali plain (gaya Bootstrap hilang, butang/jadual/jarak jadi asas), manakala ikon masih kelihatan.
+Local css/bootstrap.min.css, my page looked   : Kelihatan bergaya seperti biasa (gaya Bootstrap kembali) walaupun tanpa/tersekat akses CDN tersebut.
+One good point of a CDN                       : Mudah digunakan terus melalui pautan tanpa perlu muat turun fail ke dalam folder projek secara manual.
+One good point of a local copy                : Masih berfungsi walaupun tiada sambungan internet atau pautan CDN disekat.

@@ -20,3 +20,27 @@ CDN bootstrap.min.css blocked, my page looked : Kembali plain (gaya Bootstrap hi
 Local css/bootstrap.min.css, my page looked   : Kelihatan bergaya seperti biasa (gaya Bootstrap kembali) walaupun tanpa/tersekat akses CDN tersebut.
 One good point of a CDN                       : Mudah digunakan terus melalui pautan tanpa perlu muat turun fail ke dalam folder projek secara manual.
 One good point of a local copy                : Masih berfungsi walaupun tiada sambungan internet atau pautan CDN disekat.
+
+--------------------------------------------------
+LA1B NOTES — My development environment
+Name / class: [Mdm. Shu] / DIT2C/DIT2D
+
+1. Software and its purpose
+VS Code                 : Code editor used to write and manage project files (HTML, CSS, PHP, etc.).
+Live Server (extension) : Runs local static web pages and auto-reloads when files are saved.
+Browser + DevTools      : Displays the web page and lets you inspect elements, check Network requests, and block/test files (F12).
+XAMPP (Apache)          : Local web server that serves static files and processes server-side scripts such as PHP.
+Bootstrap CSS + JS      : UI framework providing responsive styling (buttons, tables, lists) and JavaScript interactions (such as collapse).
+Bootstrap Icons         : Icon font library that adds vector icons to a page using icon classes.
+
+2. Live Server vs Apache (XAMPP)
+Live Server address     : http://127.0.0.1:5500/index.html
+Apache address          : http://localhost/dfk20013/LA1B/
+masa.php on Apache      : Works properly — displays the server date, current time, and PHP version, updating each time F5 is pressed.
+masa.php on Live Server : Cannot execute PHP — shows raw code or triggers a file download because Live Server only handles static files.
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked : Plain again (Bootstrap styling is gone, leaving basic elements), while the icons remain.
+Local css/bootstrap.min.css, my page looked   : Styled normally again (Bootstrap styling returns) even when the CDN link is blocked or offline.
+One good point of a CDN                       : Quick and easy to link directly without manually downloading files into the project folder.
+One good point of a local copy                : Still works without an internet connection or if the CDN is blocked[cite: 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14].
